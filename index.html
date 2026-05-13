@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spanish de Cero | Mariana Language Coach</title>
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Spanish de Cero | Mariana Language Coach" />
+    <meta property="og:description" content="Language learning platform offering personalized Spanish lessons, coaching, and cultural immersion." />
+    <meta property="og:image" content="https://storage.googleapis.com/ai-studio-bucket-212404626118-us-west1/WEBS/spanish-de-cero/spanish_og.png" />
+    <meta property="og:type" content="website" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Montserrat', 'sans-serif'],
+            },
+            colors: {
+              brand: {
+                red: '#D92323', // Spanish Red
+                yellow: '#F4C430', // Spanish Yellow
+                black: '#040308',
+                blue: '#005AB7', // Kept for subtle accents if needed
+                light: '#F7FBFF',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #D92323;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #b91c1c;
+      }
+    </style>
+  </head>
+  <body class="bg-white text-brand-black antialiased">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
